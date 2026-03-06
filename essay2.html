@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>在信息洪流里练习安静 | 苹果超新鲜</title>
+  <meta name="description" content="SUB在信息洪流里练习安静" />
+  <style>
+
+:root{
+  --bg:#070b14;
+  --bg2:#0d1324;
+  --panel:rgba(15,22,40,.72);
+  --line:rgba(98, 234, 255, .22);
+  --text:#e8f7ff;
+  --muted:#9ab4c9;
+  --neon:#55e6ff;
+  --pink:#ff4fd8;
+  --purple:#8f7cff;
+  --green:#7dffb3;
+  --shadow:0 0 24px rgba(85,230,255,.18), 0 0 60px rgba(255,79,216,.08);
+  --radius:22px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--text);
+  background:
+    radial-gradient(circle at 20% 20%, rgba(143,124,255,.18), transparent 30%),
+    radial-gradient(circle at 80% 10%, rgba(85,230,255,.18), transparent 25%),
+    radial-gradient(circle at 50% 80%, rgba(255,79,216,.12), transparent 30%),
+    linear-gradient(180deg, #05070d 0%, #09101c 40%, #05070d 100%);
+  min-height:100vh;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";
+  position:fixed; inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+  background-size:28px 28px;
+  mask-image:linear-gradient(to bottom, rgba(255,255,255,.5), rgba(255,255,255,.05));
+  pointer-events:none;
+  z-index:0;
+}
+.glow{
+  position:fixed;
+  width:40vw; height:40vw; border-radius:50%;
+  filter:blur(70px); opacity:.14; z-index:0; pointer-events:none;
+}
+.g1{top:-10vw; left:-10vw; background:var(--neon);}
+.g2{right:-12vw; top:20vh; background:var(--pink);}
+.g3{left:30vw; bottom:-18vw; background:var(--purple);}
+.container{position:relative; z-index:1; width:min(92%, var(--max)); margin:0 auto;}
+.card{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  backdrop-filter:blur(18px);
+}
+a{text-decoration:none}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;}
+
+    .page{padding:40px 0 70px;}
+    .topbar{display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:24px;}
+    .back{display:inline-flex; align-items:center; gap:8px; color:var(--neon); padding:12px 16px; border-radius:14px; background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.08);}
+    .back:hover{border-color:rgba(85,230,255,.35)}
+    .article{padding:34px; max-width:860px; margin:0 auto;}
+    h1{margin:8px 0 10px; font-size:clamp(30px, 6vw, 54px); line-height:1.08; letter-spacing:-.04em;}
+    .meta{color:var(--muted); margin-bottom:28px; font-size:14px; letter-spacing:.04em;}
+    .eyebrow{display:inline-block; color:var(--green); font-size:12px; letter-spacing:.18em; text-transform:uppercase; padding:8px 12px; border-radius:999px; background:rgba(125,255,179,.08); border:1px solid rgba(125,255,179,.18);}
+    .lead{font-size:18px; color:#dffbff; line-height:1.9; margin:0 0 22px;}
+    .content p{margin:0 0 22px; color:var(--muted); line-height:2; font-size:17px;}
+    .footer-note{margin-top:30px; padding-top:18px; border-top:1px solid rgba(255,255,255,.08); color:var(--muted);}
+    @media (max-width:680px){.article{padding:24px} .content p{font-size:16px}}
+  </style>
+</head>
+<body>
+  <div class="glow g1"></div>
+  <div class="glow g2"></div>
+  <div class="glow g3"></div>
+
+  <main class="container page">
+    <div class="topbar">
+      <a class="back" href="index.html">← 返回首页</a>
+    </div>
+
+    <article class="article card">
+      <div class="eyebrow">Essay</div>
+      <h1>在信息洪流里练习安静</h1>
+      <div class="meta">作者：苹果超新鲜 · SUB在信息洪流里练习安静</div>
+      <p class="lead">这个时代最稀缺的，也许不是信息，而是安静。信息总在抵达，提醒、推送、更新、热点，它们像一层又一层浪，几乎不给人留出真正停下来的缝隙。</p>
+      <div class="content">
+        <p>这个时代最稀缺的，也许不是信息，而是安静。信息总在抵达，提醒、推送、更新、热点，它们像一层又一层浪，几乎不给人留出真正停下来的缝隙。</p>
+        <p>我们好像越来越容易知道发生了什么，却越来越难知道自己在想什么。每次打开手机，都像被吸入一个无限延展的走廊，尽头永远还有下一条内容，下一次刷新，下一种刺激。</p>
+        <p>我开始意识到，安静不是自然出现的，它需要被练习。比如把通知关掉一会儿，给自己留一段不被打断的时间；比如只读完一篇文章，而不是匆匆浏览十个标题；比如在夜里散步时，不急着拍照，也不急着分享。</p>
+        <p>真正的安静，不是世界完全没有声音，而是你在声音存在时，仍然能保留一个属于自己的内在空间。那里不必高效，不必输出，也不需要立刻变成某种成果。</p>
+        <p>当注意力重新回到自己身上，很多东西会慢慢归位。你会发现，原来不是所有信息都值得追逐，不是所有情绪都必须即时表达，也不是所有空白都需要马上填满。</p>
+      </div>
+      <div class="footer-note">读完这篇文章后，你可以返回首页继续阅读其他内容。</div>
+    </article>
+  </main>
+</body>
+</html>
